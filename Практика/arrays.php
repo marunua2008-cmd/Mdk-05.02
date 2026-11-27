@@ -27,4 +27,4 @@ echo $n [$i] , ' ';
 $n[] = 777;
 var_dump($n);
 ?>
-<h2>Цикл foreach</h2>
+<h2>Цикл foreach</h2> 
